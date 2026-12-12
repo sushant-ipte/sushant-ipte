@@ -8,14 +8,9 @@ cat > "$1" <<SVG
     .serif{font-family:Georgia,'Times New Roman',serif}
     .sans{font-family:'Helvetica Neue',Arial,sans-serif}
     .caps{letter-spacing:4px;font-size:13px;font-weight:600}
-    .fade{animation:in .9s ease-out backwards}
-    .d1{animation-delay:.1s}.d2{animation-delay:.35s}.d3{animation-delay:.6s}.d4{animation-delay:.85s}
     .cursor{animation:blink 1.1s steps(1) infinite}
-    .bar{transform-origin:80px 0;animation:grow 1s .5s cubic-bezier(.2,.7,.2,1) backwards}
-    @keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
     @keyframes blink{50%{opacity:0}}
-    @keyframes grow{from{transform:scaleX(0)}}
-    @media (prefers-reduced-motion:reduce){.fade,.bar,.cursor{animation:none;opacity:1;transform:none}}
+    @media (prefers-reduced-motion:reduce){.cursor{animation:none}}
   </style>
   <rect width="1200" height="340" rx="14" fill="$2"/>
   <line x1="80" y1="58" x2="1120" y2="58" stroke="$3" stroke-width="2"/>
@@ -51,9 +46,6 @@ C
     .serif{font-family:Georgia,'Times New Roman',serif}
     .sans{font-family:'Helvetica Neue',Arial,sans-serif}
     .caps{letter-spacing:4px;font-size:13px;font-weight:600}
-    .fade{animation:in .8s ease-out backwards}
-    @keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-    @media (prefers-reduced-motion:reduce){.fade{animation:none;opacity:1}}
   </style>
   <rect width="1200" height="200" rx="14" fill="$2"/>
   <text x="80" y="34" class="sans caps" fill="$4">THE RECORD, IN NUMBERS</text>

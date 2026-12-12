@@ -3,9 +3,6 @@
     .serif{font-family:Georgia,'Times New Roman',serif}
     .sans{font-family:'Helvetica Neue',Arial,sans-serif}
     .caps{letter-spacing:4px;font-size:13px;font-weight:600}
-    .fade{animation:in .8s ease-out backwards}
-    @keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-    @media (prefers-reduced-motion:reduce){.fade{animation:none;opacity:1}}
   </style>
   <rect width="1200" height="200" rx="14" fill="#f4f1ea"/>
   <text x="80" y="34" class="sans caps" fill="#5c5850">THE RECORD, IN NUMBERS</text>
