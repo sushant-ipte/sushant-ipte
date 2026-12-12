@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Sushant Ipte, full-stack engineer">
+  <style>
+    .serif{font-family:Georgia,'Times New Roman',serif}
+    .sans{font-family:'Helvetica Neue',Arial,sans-serif}
+    .caps{letter-spacing:4px;font-size:13px;font-weight:600}
+    .fade{opacity:0;animation:in .9s ease-out forwards}
+    .d1{animation-delay:.1s}.d2{animation-delay:.35s}.d3{animation-delay:.6s}.d4{animation-delay:.85s}
+    .cursor{animation:blink 1.1s steps(1) infinite}
+    .bar{transform-origin:80px 0;transform:scaleX(0);animation:grow 1s .5s cubic-bezier(.2,.7,.2,1) forwards}
+    @keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+    @keyframes blink{50%{opacity:0}}
+    @keyframes grow{to{transform:scaleX(1)}}
+    @media (prefers-reduced-motion:reduce){.fade,.bar,.cursor{animation:none;opacity:1;transform:none}}
+  </style>
+  <rect width="1200" height="340" rx="14" fill="#161512"/>
+  <line x1="80" y1="58" x2="1120" y2="58" stroke="#f4f1ea" stroke-width="2"/>
+  <line x1="80" y1="64" x2="1120" y2="64" stroke="#3a372f" stroke-width="1"/>
+  <text x="80" y="44" class="sans caps fade d1" fill="#a8a294">FULL-STACK ENGINEERING</text>
+  <text x="600" y="44" class="sans caps fade d1" fill="#a8a294" text-anchor="middle">MUMBAI · INDIA</text>
+  <text x="1120" y="44" class="sans caps fade d1" fill="#a8a294" text-anchor="end">7+ YEARS IN PRODUCTION</text>
+  <text x="76" y="168" class="serif fade d2" font-size="92" font-weight="700" fill="#f4f1ea">Sushant Ipte</text>
+  <rect x="80" y="190" width="150" height="6" fill="#e0612f" class="bar"/>
+  <text x="80" y="242" class="serif fade d3" font-size="27" font-style="italic" fill="#f4f1ea">Web platforms, APIs &amp; mobile apps — from the first schema to production.<tspan class="cursor" fill="#e0612f" font-style="normal"> ▍</tspan></text>
+  <line x1="80" y1="282" x2="1120" y2="282" stroke="#3a372f" stroke-width="1"/>
+  <text x="80" y="310" class="sans caps fade d4" fill="#e0612f">TYPESCRIPT · NODE.JS · REACT · NEXT.JS · AWS</text>
+  <text x="1120" y="310" class="sans caps fade d4" fill="#a8a294" text-anchor="end">OPEN SOURCE @SCORMFLOW</text>
+</svg>
