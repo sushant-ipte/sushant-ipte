@@ -93,12 +93,6 @@ const now = {
 };
 ```
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=sushant-ipte&hide_border=true&background=161512&ring=e0612f&fire=e0612f&currStreakNum=f4f1ea&sideNums=f4f1ea&currStreakLabel=e0612f&sideLabels=a8a294&dates=a8a294&stroke=3a372f" />
-  <img src="https://streak-stats.demolab.com/?user=sushant-ipte&hide_border=true&background=f4f1ea&ring=b23c12&fire=b23c12&currStreakNum=1c1b18&sideNums=1c1b18&currStreakLabel=b23c12&sideLabels=5c5850&dates=5c5850&stroke=d6cfc0" alt="GitHub contribution streak" />
-</picture>
-</p>
 
 <a id="hire"></a>
 
