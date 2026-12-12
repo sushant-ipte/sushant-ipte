@@ -21,7 +21,7 @@ I'm a full-stack engineer from Mumbai with 7+ years of shipping software that re
 
 - **I take over messy systems and make them boring.** I stabilised an undocumented Python, NestJS and Next.js banking platform in 4 weeks, and moved a PHP monolith to Node.js services that serve 3× the users with 60% faster responses.
 - **I build for everyone.** My learning platform runs 1,000+ interactive modules and meets WCAG accessibility standards.
-- **I ship, not just code.** Web apps on AWS, React Native apps and Unity games on Google Play, open-source packages with tests and CI.
+- **I ship, not just code.** Web apps on AWS, React Native apps on Google Play, open-source packages with tests and CI.
 - **I automate the boring parts.** I build AI-assisted tooling that runs routine engineering work safely and unattended, and I open-source it.
 
 > Build it simple. Test it honestly. Make it easy to hand over.
@@ -75,11 +75,11 @@ I'm a full-stack engineer from Mumbai with 7+ years of shipping software that re
 | **Backend** | Node.js · NestJS · Express · REST · GraphQL · microservices · Python |
 | **Data** | PostgreSQL · MongoDB · MySQL · Redis · Elasticsearch · RabbitMQ |
 | **Cloud** | AWS · Docker · Kubernetes · GitHub Actions · Linux |
-| **Mobile & games** | React Native · Unity · C# · Google Play |
+| **Mobile** | React Native · Google Play |
 | **AI** | LLM integration · AI agents · Claude Code · MCP |
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,angular,nodejs,nestjs,graphql,postgres,mongodb,redis,docker,kubernetes,aws,githubactions,unity&perline=15" alt="TypeScript, React, Next.js, Angular, Node.js, NestJS, GraphQL, PostgreSQL, MongoDB, Redis, Docker, Kubernetes, AWS, GitHub Actions, Unity" />
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,angular,nodejs,nestjs,graphql,postgres,mongodb,redis,docker,kubernetes,aws,githubactions&perline=14" alt="TypeScript, React, Next.js, Angular, Node.js, NestJS, GraphQL, PostgreSQL, MongoDB, Redis, Docker, Kubernetes, AWS, GitHub Actions" />
 </p>
 
 ## № 04 — On my desk now
@@ -88,7 +88,7 @@ I'm a full-stack engineer from Mumbai with 7+ years of shipping software that re
 const now = {
   building:  ["ScormFlow", "claude-conductor"],
   exploring: ["AI agents", "MCP", "LLM-powered dev tooling"],
-  shipping:  ["React Native apps", "Unity games on Google Play"],
+  shipping:  ["React Native apps on Google Play"],
   askMeAbout: ["Node.js at scale", "legacy rescues", "e-learning standards"],
 };
 ```
