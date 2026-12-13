@@ -17,7 +17,7 @@ cat > "$1" <<SVG
   <line x1="80" y1="64" x2="1120" y2="64" stroke="$5" stroke-width="1"/>
   <text x="80" y="44" class="sans caps fade d1" fill="$4">FULL-STACK ENGINEERING</text>
   <text x="600" y="44" class="sans caps fade d1" fill="$4" text-anchor="middle">MUMBAI · INDIA</text>
-  <text x="1120" y="44" class="sans caps fade d1" fill="$4" text-anchor="end">7+ YEARS IN PRODUCTION</text>
+  <text x="1120" y="44" class="sans caps fade d1" fill="$4" text-anchor="end">9+ YEARS IN PRODUCTION</text>
   <text x="76" y="168" class="serif fade d2" font-size="92" font-weight="700" fill="$3">Sushant Ipte</text>
   <rect x="80" y="190" width="150" height="6" fill="$6" class="bar"/>
   <text x="80" y="242" class="serif fade d3" font-size="27" font-style="italic" fill="$3">Web platforms, APIs &amp; mobile apps — from the first schema to production.<tspan class="cursor" fill="$6" font-style="normal"> ▍</tspan></text>

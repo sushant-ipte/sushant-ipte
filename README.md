@@ -17,7 +17,7 @@
 
 ## № 01 — What I bring to a team
 
-I'm a full-stack engineer from Mumbai with 7+ years of shipping software that real people depend on. I work TypeScript end to end, and I'm happiest owning a feature from the database schema to the deployed UI.
+I'm a full-stack engineer from Mumbai with 9+ years of shipping software that real people depend on. I work TypeScript end to end, and I'm happiest owning a feature from the database schema to the deployed UI.
 
 - **I take over messy systems and make them boring.** I stabilised an undocumented Python, NestJS and Next.js banking platform in 4 weeks with 70% fewer post-handover defects, and moved a PHP monolith to Node.js services that serve 3× the users with 60% faster responses.
 - **I build for everyone.** My WCAG 2.0 learning platform runs 1,000+ interactive modules and lifted client retention by 25%, and today I hold a 170k-line classroom app to WCAG 2.2 AA.
