@@ -86,12 +86,21 @@ I'm a full-stack engineer from Mumbai with 7+ years of shipping software that re
 
 ```ts
 const now = {
+  atWork:    "Leading a classroom math whiteboard (React 19 + TypeScript, Node.js)",
   building:  ["ScormFlow", "claude-conductor"],
   exploring: ["AI agents", "MCP", "LLM-powered dev tooling"],
-  shipping:  ["React Native apps on Google Play"],
-  askMeAbout: ["Node.js at scale", "legacy rescues", "e-learning standards"],
+  askMeAbout: ["Node.js at scale", "legacy rescues", "accessibility", "e-learning standards"],
 };
 ```
+
+**At work right now**, I lead engineering on an interactive math whiteboard used in classrooms on interactive panels, iPads and desktops:
+
+- 🧮 **25+ interactive manipulatives** (number lines, fraction tiles, base-10 pieces, pattern blocks, clocks, card decks) on one canvas with freehand drawing, shapes and a math editor, in English and Spanish
+- ♿ **WCAG 2.2 AA by contract**: keyboard and screen-reader support, automated axe and VoiceOver checks, and an external accessibility audit fixed one finding per PR
+- 💾 **Save, share and SSO**: share codes stored on S3, server-synced drafts, SAML single sign-on with silent login, and admin masquerade, on a Node.js + Express + MySQL backend
+- 🧪 **Quality on old hardware**: runs back to Chrome 60, guarded by 160+ Vitest and Playwright test files (touch and iPad included) and stamped, reproducible release builds
+- 🤖 **AI-native team workflow**: I designed the team's Claude Code setup (9 role-scoped agents and 11 skills with a research → plan → implement → test → land loop that learns from every fix)
+- 📈 **Scale**: ~170k lines of TypeScript, 2,700+ commits and ~690 PRs in 10 months
 
 
 <a id="hire"></a>
