@@ -96,7 +96,7 @@ const now = {
 **At work right now**, I lead engineering on an interactive math whiteboard used in classrooms on interactive panels, iPads and desktops:
 
 - 🧮 **25+ interactive manipulatives** (number lines, fraction tiles, base-10 pieces, pattern blocks, clocks, card decks) on one canvas with freehand drawing, shapes and a math editor, in English and Spanish
-- ♿ **WCAG 2.2 AA by contract**: keyboard and screen-reader support, automated axe and VoiceOver checks, and an external accessibility audit fixed one finding per PR
+- ♿ **WCAG 2.2 AA by contract**: keyboard and screen-reader support, automated axe and VoiceOver checks, and every finding from an external accessibility audit fixed in its own PR
 - 💾 **Save, share and SSO**: share codes stored on S3, server-synced drafts, SAML single sign-on with silent login, and admin masquerade, on a Node.js + Express + MySQL backend
 - 🧪 **Quality on old hardware**: runs back to Chrome 60, guarded by 160+ Vitest and Playwright test files (touch and iPad included) and stamped, reproducible release builds
 - 🤖 **AI-native team workflow**: I designed the team's Claude Code setup (9 role-scoped agents and 11 skills with a research → plan → implement → test → land loop that learns from every fix)
