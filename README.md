@@ -19,8 +19,9 @@
 
 I'm a full-stack engineer from Mumbai with 7+ years of shipping software that real people depend on. I work TypeScript end to end, and I'm happiest owning a feature from the database schema to the deployed UI.
 
-- **I take over messy systems and make them boring.** I stabilised an undocumented Python, NestJS and Next.js banking platform in 4 weeks, and moved a PHP monolith to Node.js services that serve 3× the users with 60% faster responses.
-- **I build for everyone.** My learning platform runs 1,000+ interactive modules and meets WCAG accessibility standards.
+- **I take over messy systems and make them boring.** I stabilised an undocumented Python, NestJS and Next.js banking platform in 4 weeks with 70% fewer post-handover defects, and moved a PHP monolith to Node.js services that serve 3× the users with 60% faster responses.
+- **I build for everyone.** My WCAG 2.0 learning platform runs 1,000+ interactive modules and lifted client retention by 25%, and today I hold a 170k-line classroom app to WCAG 2.2 AA.
+- **I make data fast.** An Elasticsearch and RabbitMQ analytics pipeline I architected made queries 3x faster and cut downtime by 65%.
 - **I ship, not just code.** Web apps on AWS, React Native apps through Play Store release and publishing, open-source packages with tests and CI.
 - **I automate the boring parts.** I build AI-assisted tooling and scheduled pipelines that run routine engineering, release and publishing work unattended, and I open-source the reusable parts.
 
@@ -72,11 +73,13 @@ I'm a full-stack engineer from Mumbai with 7+ years of shipping software that re
 | | |
 | :--- | :--- |
 | **Frontend** | TypeScript · React · Next.js · Angular · Tailwind CSS · accessibility (WCAG) |
-| **Backend** | Node.js · NestJS · Express · REST · GraphQL · microservices · Python |
+| **Backend** | Node.js · NestJS · Express · REST · GraphQL · microservices · PHP · Python |
 | **Data** | PostgreSQL · MongoDB · MySQL · Redis · Elasticsearch · RabbitMQ |
 | **Cloud** | AWS · Docker · Kubernetes · GitHub Actions · Linux |
+| **Testing** | Vitest · Playwright · Jest · React Testing Library · axe |
+| **Auth & observability** | SAML SSO · JWT · Datadog RUM/APM |
 | **Mobile** | React Native · Play Store release and publishing |
-| **AI** | LLM integration · AI agents · Claude Code · MCP |
+| **AI & automation** | LLM integration · AI agents · Claude Code · MCP · scheduled build, release and publishing pipelines |
 
 <p>
   <img src="https://skillicons.dev/icons?i=ts,react,nextjs,angular,nodejs,nestjs,graphql,postgres,mongodb,redis,docker,kubernetes,aws,githubactions&perline=14" alt="TypeScript, React, Next.js, Angular, Node.js, NestJS, GraphQL, PostgreSQL, MongoDB, Redis, Docker, Kubernetes, AWS, GitHub Actions" />
@@ -97,10 +100,10 @@ const now = {
 
 - 🧮 **25+ interactive manipulatives** (number lines, fraction tiles, base-10 pieces, pattern blocks, clocks, card decks) on one canvas with freehand drawing, shapes and a math editor, in English and Spanish
 - ♿ **WCAG 2.2 AA by contract**: keyboard and screen-reader support, automated axe and VoiceOver checks, and every finding from an external accessibility audit fixed in its own PR
-- 💾 **Save, share and SSO**: share codes stored on S3, server-synced drafts, SAML single sign-on with silent login, and admin masquerade, on a Node.js + Express + MySQL backend
+- 💾 **Save, share and SSO**: share codes stored on S3, server-synced drafts and SAML single sign-on with silent login, on a Node.js + Express + MySQL backend
 - 🧪 **Quality on old hardware**: runs back to Chrome 60, guarded by 160+ Vitest and Playwright test files (touch and iPad included) and stamped, reproducible release builds
 - 🤖 **AI-native team workflow**: I designed the team's Claude Code setup (9 role-scoped agents and 11 skills with a research → plan → implement → test → land loop that learns from every fix)
-- 📈 **Scale**: ~170k lines of TypeScript, 2,700+ commits and ~690 PRs in 10 months
+- 📈 **Scale**: ~170k lines of TypeScript and 2,700+ commits in 10 months
 
 
 <a id="hire"></a>
