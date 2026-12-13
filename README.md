@@ -21,7 +21,7 @@ I'm a full-stack engineer from Mumbai with 9+ years of shipping software that re
 
 - **I take over messy systems and make them boring.** I stabilised an undocumented Python, NestJS and Next.js banking platform in 4 weeks with 70% fewer post-handover defects, and moved a PHP monolith to Node.js services that serve 3× the users with 60% faster responses.
 - **I build for everyone.** My WCAG 2.0 learning platform runs 1,000+ interactive modules and lifted client retention by 25%, and today I hold a 170k-line classroom app to WCAG 2.2 AA.
-- **I make data fast.** An Elasticsearch and RabbitMQ analytics pipeline I architected made queries 3x faster and cut downtime by 65%.
+- **I make data fast.** I delivered a high-throughput data ingestion platform on Redis, RabbitMQ and Elasticsearch that made queries 3x faster and cut downtime by 65%.
 - **I ship, not just code.** Web apps on AWS, React Native apps through Play Store release and publishing, open-source packages with tests and CI.
 - **I automate the boring parts.** I build AI-assisted tooling and scheduled pipelines that run routine engineering, release and publishing work unattended, and I open-source the reusable parts.
 
