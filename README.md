@@ -21,8 +21,8 @@ I'm a full-stack engineer from Mumbai with 7+ years of shipping software that re
 
 - **I take over messy systems and make them boring.** I stabilised an undocumented Python, NestJS and Next.js banking platform in 4 weeks, and moved a PHP monolith to Node.js services that serve 3× the users with 60% faster responses.
 - **I build for everyone.** My learning platform runs 1,000+ interactive modules and meets WCAG accessibility standards.
-- **I ship, not just code.** Web apps on AWS, React Native apps on Google Play, open-source packages with tests and CI.
-- **I automate the boring parts.** I build AI-assisted tooling that runs routine engineering work safely and unattended, and I open-source it.
+- **I ship, not just code.** Web apps on AWS, React Native apps through Play Store release and publishing, open-source packages with tests and CI.
+- **I automate the boring parts.** I build AI-assisted tooling and scheduled pipelines that run routine engineering, release and publishing work unattended, and I open-source the reusable parts.
 
 > Build it simple. Test it honestly. Make it easy to hand over.
 
@@ -75,7 +75,7 @@ I'm a full-stack engineer from Mumbai with 7+ years of shipping software that re
 | **Backend** | Node.js · NestJS · Express · REST · GraphQL · microservices · Python |
 | **Data** | PostgreSQL · MongoDB · MySQL · Redis · Elasticsearch · RabbitMQ |
 | **Cloud** | AWS · Docker · Kubernetes · GitHub Actions · Linux |
-| **Mobile** | React Native · Google Play |
+| **Mobile** | React Native · Play Store release and publishing |
 | **AI** | LLM integration · AI agents · Claude Code · MCP |
 
 <p>
